@@ -16,6 +16,8 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import com.ud.minesweeper.ui.theme.MinesweeperTheme
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.ui.Alignment
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -36,30 +38,23 @@ class MainActivity : ComponentActivity() {
 @Composable
 fun LevelScreen(modifier: Modifier = Modifier) {
 
-    Column{
-        Text(
-            text = "Levels:",
-            modifier = modifier
-        )
+    Column(
+        modifier = Modifier.fillMaxSize(),   // ocupa toda la pantalla
+        verticalArrangement = Arrangement.Center, // centra vertical
+        horizontalAlignment = Alignment.CenterHorizontally // centra horizontal
+    ){
+        Text(text = "Levels:")
 
-        Button(
-            onClick = {},
-            modifier = modifier,
-            content = {Text("Low")},
-        )
+        Button(onClick = {}) {
+            Text("Low")
+        }
 
-        Button(
-            onClick = {},
-            modifier = modifier,
-            content = {Text("Medium")},
-        )
+        Button(onClick = {}) {
+            Text("Medium")
+        }
 
-
-        Button(
-            onClick = {},
-            modifier = modifier,
-            content = {Text("High")},
-        )
+        Button(onClick = {}) {
+            Text("High")
+        }
     }
-
 }
